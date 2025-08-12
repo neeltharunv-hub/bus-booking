@@ -1,0 +1,34 @@
+{
+  "BK0001": {
+    "bkid": "BK0001",
+    "sid": "22WU0104059",
+    "bid": "b002",
+    "seat_no": 2,
+    "status": "RESCHEDULED",
+    "booked_on": "2025-08-12 00:50"
+  },
+  "BK0002": {
+    "bkid": "BK0002",
+    "sid": "22WU0104055",
+    "bid": "b002",
+    "seat_no": 17,
+    "status": "CANCELLED",
+    "booked_on": "2025-08-12 01:08"
+  },
+  "BK0003": {
+    "bkid": "BK0003",
+    "sid": "22WU0104055",
+    "bid": "b002",
+    "seat_no": 1,
+    "status": "CONFIRMED",
+    "booked_on": "2025-08-12 01:08"
+  },
+  "BK0004": {
+    "bkid": "BK0004",
+    "sid": "22Wu0101063",
+    "bid": "b002",
+    "seat_no": 18,
+    "status": "CONFIRMED",
+    "booked_on": "2025-08-12 11:28"
+  }
+}
